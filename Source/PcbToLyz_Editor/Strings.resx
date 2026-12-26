@@ -1,0 +1,897 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="補正・精度設定不正" xml:space="preserve">
+    <value>Invalid compensation or tolerance settings.</value>
+  </data>
+  <data name="外形GerberまたはExcellonドリルを1つ以上選択してください。" xml:space="preserve">
+    <value>Select at least one Gerber outline or Excellon drill file.</value>
+  </data>
+  <data name="指定された外形Gerberが見つかりません。&#13;&#10;" xml:space="preserve">
+    <value>The specified Gerber outline was not found.&#13;
+</value>
+  </data>
+  <data name="指定されたドリルファイルが見つかりません。&#13;&#10;" xml:space="preserve">
+    <value>The specified drill file was not found.&#13;
+</value>
+  </data>
+  <data name="外形輪郭どうしが交差しています。" xml:space="preserve">
+    <value>PCB contours intersect.</value>
+  </data>
+  <data name="加工対象の外形・穴・長穴がありません。" xml:space="preserve">
+    <value>No outline, holes or slots to process.</value>
+  </data>
+  <data name=" 個の穴または長穴が外形の外側／内側切り抜きにかかっています。原点・単位・桁数を確認してください。" xml:space="preserve">
+    <value> holes or slots intersect the PCB boundary or a cutout. Check origin, units and coordinate format.</value>
+  </data>
+  <data name="出力寸法が10mを超えています。座標設定を確認してください。" xml:space="preserve">
+    <value>Output dimensions exceed 10 m. Check coordinate settings.</value>
+  </data>
+  <data name="出力寸法が不正です。" xml:space="preserve">
+    <value>Invalid output dimensions.</value>
+  </data>
+  <data name="図形追加" xml:space="preserve">
+    <value>Add shape</value>
+  </data>
+  <data name="{0:0.###} × {1:0.###} mm   |   {2:0}%   |   上端左 (0, 0)" xml:space="preserve">
+    <value>{0:0.###} × {1:0.###} mm   |   {2:0}%   |   Top left (0, 0)</value>
+  </data>
+  <data name="ファイル" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="新規" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="開く" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="保存" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="名前を付けて保存" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="プリンター用紙設定..." xml:space="preserve">
+    <value>Printer Page Setup...</value>
+  </data>
+  <data name="印刷プレビュー (1:1)..." xml:space="preserve">
+    <value>Print Preview (1:1)...</value>
+  </data>
+  <data name="印刷 (1:1)..." xml:space="preserve">
+    <value>Print (1:1)...</value>
+  </data>
+  <data name="LYZ出力..." xml:space="preserve">
+    <value>Export LYZ...</value>
+  </data>
+  <data name="終了" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="編集" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="元に戻す" xml:space="preserve">
+    <value>Undo</value>
+  </data>
+  <data name="やり直す" xml:space="preserve">
+    <value>Redo</value>
+  </data>
+  <data name="切り取り" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="コピー" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="貼り付け" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  <data name="複製" xml:space="preserve">
+    <value>Duplicate</value>
+  </data>
+  <data name="削除" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="グループ解除" xml:space="preserve">
+    <value>Ungroup</value>
+  </data>
+  <data name="前に移動" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="後に移動" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="データ呼び出し" xml:space="preserve">
+    <value>Import Data</value>
+  </data>
+  <data name="PCB追加..." xml:space="preserve">
+    <value>Add PCB...</value>
+  </data>
+  <data name="LYZ追加..." xml:space="preserve">
+    <value>Add LYZ...</value>
+  </data>
+  <data name="LYZ作業領域読込" xml:space="preserve">
+    <value>Read LYZ Working Area</value>
+  </data>
+  <data name="選択" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="矩形" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="円" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="楕円" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="直線" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="数値で追加" xml:space="preserve">
+    <value>Numeric Add</value>
+  </data>
+  <data name="全体表示" xml:space="preserve">
+    <value>Fit</value>
+  </data>
+  <data name="角丸矩形" xml:space="preserve">
+    <value>Rounded Rectangle</value>
+  </data>
+  <data name="図形の左上を座標基準にする" xml:space="preserve">
+    <value>Use top-left reference</value>
+  </data>
+  <data name="クリック選択・ドラッグ移動" xml:space="preserve">
+    <value>Click to select / drag to move</value>
+  </data>
+  <data name="作業領域" xml:space="preserve">
+    <value>Working Area</value>
+  </data>
+  <data name="幅 (mm)" xml:space="preserve">
+    <value>Width (mm)</value>
+  </data>
+  <data name="高さ (mm)" xml:space="preserve">
+    <value>Height (mm)</value>
+  </data>
+  <data name="外枠余白 (mm)" xml:space="preserve">
+    <value>Inset (mm)</value>
+  </data>
+  <data name="外枠追加" xml:space="preserve">
+    <value>Add Frame</value>
+  </data>
+  <data name="外枠の角を丸く" xml:space="preserve">
+    <value>Round corners</value>
+  </data>
+  <data name="LYZ読み込み時に元の座標を維持" xml:space="preserve">
+    <value>Keep original LYZ positions</value>
+  </data>
+  <data name="図形一覧（1ファイル＝1グループ）" xml:space="preserve">
+    <value>Shapes (one file = one group)</value>
+  </data>
+  <data name="↑ 前に移動" xml:space="preserve">
+    <value>↑ Move up</value>
+  </data>
+  <data name="↓ 後に移動" xml:space="preserve">
+    <value>↓ Move down</value>
+  </data>
+  <data name="選択図形の設定" xml:space="preserve">
+    <value>Shape Properties</value>
+  </data>
+  <data name="名前" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="中心 X (mm)" xml:space="preserve">
+    <value>Center X (mm)</value>
+  </data>
+  <data name="中心 Y (mm)" xml:space="preserve">
+    <value>Center Y (mm)</value>
+  </data>
+  <data name="縦横比を固定" xml:space="preserve">
+    <value>Lock aspect</value>
+  </data>
+  <data name="回転 (°)" xml:space="preserve">
+    <value>Angle (°)</value>
+  </data>
+  <data name="左右反転" xml:space="preserve">
+    <value>Flip H</value>
+  </data>
+  <data name="上下反転" xml:space="preserve">
+    <value>Flip V</value>
+  </data>
+  <data name="切断外枠" xml:space="preserve">
+    <value>Cut frame</value>
+  </data>
+  <data name="表示・出力" xml:space="preserve">
+    <value>Show / Export</value>
+  </data>
+  <data name="角丸半径 R (mm)" xml:space="preserve">
+    <value>Corner R (mm)</value>
+  </data>
+  <data name="図形設定を適用" xml:space="preserve">
+    <value>Apply Shape Settings</value>
+  </data>
+  <data name="グリッド" xml:space="preserve">
+    <value>Grid</value>
+  </data>
+  <data name="スナップ" xml:space="preserve">
+    <value>Snap</value>
+  </data>
+  <data name="円をネイティブLYZで出力" xml:space="preserve">
+    <value>Export native LYZ circles</value>
+  </data>
+  <data name="図形 0" xml:space="preserve">
+    <value>Shapes 0</value>
+  </data>
+  <data name="クリック選択・ドラッグ移動  |  ホイール拡大  |  中ボタンドラッグ移動" xml:space="preserve">
+    <value>Click to select / drag to move | Wheel: zoom | Middle button: pan</value>
+  </data>
+  <data name="ドラッグで角丸矩形を描画（小さい図形では R を自動縮小）" xml:space="preserve">
+    <value>Drag to draw a rounded rectangle (R is limited by the shape size).</value>
+  </data>
+  <data name="キャンバス上でドラッグして図形を描画" xml:space="preserve">
+    <value>Drag on the canvas to draw a shape.</value>
+  </data>
+  <data name="左上" xml:space="preserve">
+    <value>Top left</value>
+  </data>
+  <data name="中心" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="[外枠] " xml:space="preserve">
+    <value>[Frame] </value>
+  </data>
+  <data name="[非表示] " xml:space="preserve">
+    <value>[Hidden] </value>
+  </data>
+  <data name="   作業領域外: " xml:space="preserve">
+    <value>   Outside working area: </value>
+  </data>
+  <data name=" 図形（出力不可）" xml:space="preserve">
+    <value> shapes (export blocked)</value>
+  </data>
+  <data name="図形 {0}  |  作業領域 {1:0.###} × {2:0.###} mm{3}" xml:space="preserve">
+    <value>Shapes {0}  |  Working Area {1:0.###} × {2:0.###} mm{3}</value>
+  </data>
+  <data name="図形" xml:space="preserve">
+    <value>Shape</value>
+  </data>
+  <data name="幅は0より大きい値を入力してください。" xml:space="preserve">
+    <value>Enter a width greater than 0.</value>
+  </data>
+  <data name="高さは0より大きい値を入力してください。" xml:space="preserve">
+    <value>Enter a height greater than 0.</value>
+  </data>
+  <data name="図形数の上限です。" xml:space="preserve">
+    <value>Shape count limit reached.</value>
+  </data>
+  <data name="クリップボードの図形データが大きすぎます。" xml:space="preserve">
+    <value>Clipboard shape data is too large.</value>
+  </data>
+  <data name="グループ解除後の図形数が上限を超えます。" xml:space="preserve">
+    <value>Ungrouping would exceed the shape count limit.</value>
+  </data>
+  <data name="読み込みエラー" xml:space="preserve">
+    <value>Import Error</value>
+  </data>
+  <data name="作業領域サイズのみ読み込み: " xml:space="preserve">
+    <value>Read working area size only: </value>
+  </data>
+  <data name="LYZはドラッグ＆ドロップできます。Gerber/Excellonは「PCB追加」から指定してください。" xml:space="preserve">
+    <value>LYZ files support drag and drop. For Gerber/Excellon, use Import Data &gt; Add PCB.</value>
+  </data>
+  <data name="LYZ編集プロジェクト (*.lyzp)|*.lyzp" xml:space="preserve">
+    <value>LYZ editor project (*.lyzp)|*.lyzp</value>
+  </data>
+  <data name="未保存の編集があります。保存しますか？" xml:space="preserve">
+    <value>There are unsaved changes. Save them?</value>
+  </data>
+  <data name="確認" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="LYZ出力完了: " xml:space="preserve">
+    <value>LYZ exported: </value>
+  </data>
+  <data name="LYZを出力しました。LaserDRWで作業領域・加工寸法・向き・切断順序を確認してください。" xml:space="preserve">
+    <value>LYZ exported. Check the working area, dimensions, orientation and cutting order in LaserDRW.</value>
+  </data>
+  <data name="出力" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="作業領域外の図形があります。作業領域内に移動してから印刷してください。" xml:space="preserve">
+    <value>Shapes lie outside the working area. Move them inside before printing.</value>
+  </data>
+  <data name="使用できるプリンターがありません。" xml:space="preserve">
+    <value>No valid printer is available.</value>
+  </data>
+  <data name="原寸1:1で {0} ページに分割して印刷します。続行しますか？" xml:space="preserve">
+    <value>Print at actual size (1:1) on {0} tiled pages. Continue?</value>
+  </data>
+  <data name="印刷" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="設定保存不可: " xml:space="preserve">
+    <value>Could not save settings: </value>
+  </data>
+  <data name="エラー" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="角丸半径 R は 0.001 mm 以上、幅・高さの小さい方の半分以下にしてください。" xml:space="preserve">
+    <value>Corner radius R must be at least 0.001 mm and no more than half the shorter side.</value>
+  </data>
+  <data name="図形がありません。" xml:space="preserve">
+    <value>No shapes found.</value>
+  </data>
+  <data name="線の長さが短すぎます。" xml:space="preserve">
+    <value>The line is too short.</value>
+  </data>
+  <data name="幅・高さが小さすぎます。" xml:space="preserve">
+    <value>Width or height is too small.</value>
+  </data>
+  <data name="不明な図形" xml:space="preserve">
+    <value>Unknown shape.</value>
+  </data>
+  <data name="外枠の余白が大きすぎるか、不正です。" xml:space="preserve">
+    <value>The frame inset is too large or invalid.</value>
+  </data>
+  <data name="外枠の角丸半径 R は 0.001 mm 以上、余白を除いた外枠の幅・高さの小さい方の半分以下にしてください。" xml:space="preserve">
+    <value>Frame corner radius R must be at least 0.001 mm and no more than half the shorter frame dimension after inset.</value>
+  </data>
+  <data name="作業領域外枠（角丸）" xml:space="preserve">
+    <value>Rounded Frame</value>
+  </data>
+  <data name="作業領域外枠" xml:space="preserve">
+    <value>Working Area Frame</value>
+  </data>
+  <data name="作業領域外にある図形: " xml:space="preserve">
+    <value>Shapes outside working area: </value>
+  </data>
+  <data name="。作業領域内に移動するか作業領域サイズを変更してください。" xml:space="preserve">
+    <value>. Move them inside or change the working area size.</value>
+  </data>
+  <data name="作業領域の寸法は 0.001～10000 mm です。" xml:space="preserve">
+    <value>Working area dimensions must be 0.001–10000 mm.</value>
+  </data>
+  <data name="図形数が多すぎます。" xml:space="preserve">
+    <value>Too many shapes.</value>
+  </data>
+  <data name="図形の座標または拡大率が不正です。" xml:space="preserve">
+    <value>Invalid shape coordinates or scale.</value>
+  </data>
+  <data name="図形データ不正" xml:space="preserve">
+    <value>Invalid shape data.</value>
+  </data>
+  <data name="円の寸法が不正です。" xml:space="preserve">
+    <value>Invalid circle dimensions.</value>
+  </data>
+  <data name="線分の頂点が不足しています。" xml:space="preserve">
+    <value>Too few vertices in line path.</value>
+  </data>
+  <data name="総頂点数の上限を超えました。" xml:space="preserve">
+    <value>Total vertex limit exceeded.</value>
+  </data>
+  <data name="頂点座標不正" xml:space="preserve">
+    <value>Invalid vertex coordinates.</value>
+  </data>
+  <data name="角丸矩形の半径が不正です。" xml:space="preserve">
+    <value>Invalid rounded rectangle radius.</value>
+  </data>
+  <data name="図形寸法が不正です。" xml:space="preserve">
+    <value>Invalid shape dimensions.</value>
+  </data>
+  <data name="ルート終了M16がありません" xml:space="preserve">
+    <value>Missing routing end command M16.</value>
+  </data>
+  <data name="ルート中の工具変更" xml:space="preserve">
+    <value>Tool change during routing.</value>
+  </data>
+  <data name="工具径の単位が未指定" xml:space="preserve">
+    <value>Tool diameter units not specified.</value>
+  </data>
+  <data name="工具径が0以下" xml:space="preserve">
+    <value>Tool diameter must be positive.</value>
+  </data>
+  <data name="ルート開始位置が不正" xml:space="preserve">
+    <value>Invalid routing start position.</value>
+  </data>
+  <data name="単一直線ルートのみ対応（1本の長穴）" xml:space="preserve">
+    <value>Only single straight routing segments (one slot) are supported.</value>
+  </data>
+  <data name="METRIC/INCH単位が未指定" xml:space="preserve">
+    <value>METRIC/INCH units not specified.</value>
+  </data>
+  <data name=": 整数座標の桁・ゼロ省略指定が不足しています。既定 " xml:space="preserve">
+    <value>: Integer coordinate digits or zero suppression are not specified. Using default </value>
+  </data>
+  <data name="後方" xml:space="preserve">
+    <value>trailing</value>
+  </data>
+  <data name="前方" xml:space="preserve">
+    <value>leading</value>
+  </data>
+  <data name="ゼロ省略を使用。寸法を確認してください。" xml:space="preserve">
+    <value> zero suppression. Check dimensions.</value>
+  </data>
+  <data name="ルート中のG85" xml:space="preserve">
+    <value>G85 during routing.</value>
+  </data>
+  <data name="G85長穴形式不正" xml:space="preserve">
+    <value>Invalid G85 slot format.</value>
+  </data>
+  <data name="非対応Gコード" xml:space="preserve">
+    <value>Unsupported G code.</value>
+  </data>
+  <data name="非対応Excellonコマンド" xml:space="preserve">
+    <value>Unsupported Excellon command.</value>
+  </data>
+  <data name="ルート中のドリル" xml:space="preserve">
+    <value>Drill command during routing.</value>
+  </data>
+  <data name="複数区間・円弧ルートは非対応です" xml:space="preserve">
+    <value>Multi-segment and arc routing are unsupported.</value>
+  </data>
+  <data name="ルート中の早送り" xml:space="preserve">
+    <value>Rapid move during routing.</value>
+  </data>
+  <data name="行目 " xml:space="preserve">
+    <value>: </value>
+  </data>
+  <data name="ルート終了M16がありません。" xml:space="preserve">
+    <value>Missing routing end command M16.</value>
+  </data>
+  <data name="長穴始点なし" xml:space="preserve">
+    <value>Slot start point missing.</value>
+  </data>
+  <data name="座標形式不正" xml:space="preserve">
+    <value>Invalid coordinate format.</value>
+  </data>
+  <data name="工具T" xml:space="preserve">
+    <value>Tool T</value>
+  </data>
+  <data name="の径が未定義です。" xml:space="preserve">
+    <value> has no defined diameter.</value>
+  </data>
+  <data name="工具径 " xml:space="preserve">
+    <value>Tool diameter </value>
+  </data>
+  <data name=" mm がカット幅補正値以下です。" xml:space="preserve">
+    <value> mm is no greater than the kerf compensation.</value>
+  </data>
+  <data name="円弧半径または近似精度が不正です。" xml:space="preserve">
+    <value>Invalid arc radius or approximation tolerance.</value>
+  </data>
+  <data name="円弧近似精度が細かすぎます。" xml:space="preserve">
+    <value>Arc approximation tolerance is too fine.</value>
+  </data>
+  <data name="円弧の分割数が多すぎます。" xml:space="preserve">
+    <value>Too many arc segments.</value>
+  </data>
+  <data name="G74の円弧中心を決定できません。" xml:space="preserve">
+    <value>Cannot determine G74 arc center.</value>
+  </data>
+  <data name="Gerber円弧の始点・終点半径が一致しません。" xml:space="preserve">
+    <value>Gerber arc start and end radii do not match.</value>
+  </data>
+  <data name="PCB外形が閉じていません。終点 (" xml:space="preserve">
+    <value>PCB outline is not closed. End point (</value>
+  </data>
+  <data name=") mm。外形データまたは接続許容値を確認してください。" xml:space="preserve">
+    <value>) mm. Check outline data or join tolerance.</value>
+  </data>
+  <data name="面積ゼロの外形です。" xml:space="preserve">
+    <value>Outline has zero area.</value>
+  </data>
+  <data name="外形の隙間 {0} 箇所の端点を中点に合わせました（最大 {1:F3} mm）。加工前に確認してください。" xml:space="preserve">
+    <value>Adjusted {0} outline gaps to the midpoint (max {1:F3} mm). Check before cutting.</value>
+  </data>
+  <data name="輪郭の面積がありません。" xml:space="preserve">
+    <value>Contour has no area.</value>
+  </data>
+  <data name="外形の頂点が多すぎます。円弧精度を調整してください。" xml:space="preserve">
+    <value>Too many outline vertices. Adjust arc tolerance.</value>
+  </data>
+  <data name="外形または補正後の輪郭が自己交差しています。" xml:space="preserve">
+    <value>Outline or compensated contour self-intersects.</value>
+  </data>
+  <data name="折り返し部分は補正できません。" xml:space="preserve">
+    <value>Cannot compensate a reversal.</value>
+  </data>
+  <data name="鋭角のカット幅補正量が過大です。補正値を0にして確認してください。" xml:space="preserve">
+    <value>Excessive kerf compensation at an acute angle. Check with compensation set to zero.</value>
+  </data>
+  <data name="カット幅補正により輪郭が消滅しました。" xml:space="preserve">
+    <value>Kerf compensation eliminated a contour.</value>
+  </data>
+  <data name="数値が不正です。" xml:space="preserve">
+    <value>Invalid number.</value>
+  </data>
+  <data name="座標桁数がフォーマット指定に合いません: " xml:space="preserve">
+    <value>Coordinate digits do not match the format: </value>
+  </data>
+  <data name="FSフォーマット非対応" xml:space="preserve">
+    <value>Unsupported FS format.</value>
+  </data>
+  <data name="単位未指定" xml:space="preserve">
+    <value>Units not specified.</value>
+  </data>
+  <data name="非対応のGerberコマンド" xml:space="preserve">
+    <value>Unsupported Gerber command.</value>
+  </data>
+  <data name="非対応のGコード" xml:space="preserve">
+    <value>Unsupported G code.</value>
+  </data>
+  <data name="非対応のMコード" xml:space="preserve">
+    <value>Unsupported M code.</value>
+  </data>
+  <data name="非対応のDコード" xml:space="preserve">
+    <value>Unsupported D code.</value>
+  </data>
+  <data name="MO/FSの単位・座標桁指定が必要です" xml:space="preserve">
+    <value>MO/FS units and coordinate digits are required.</value>
+  </data>
+  <data name="始点未指定" xml:space="preserve">
+    <value>Start point not specified.</value>
+  </data>
+  <data name="円形以外のフラッシュは非対応" xml:space="preserve">
+    <value>Only circular flashes are supported.</value>
+  </data>
+  <data name="Gerber外形がありません。" xml:space="preserve">
+    <value>No Gerber outline found.</value>
+  </data>
+  <data name="プリンターの印刷可能範囲が不正です。" xml:space="preserve">
+    <value>Invalid printer printable area.</value>
+  </data>
+  <data name="原寸印刷が100ページを超えます。大きいプリンター用紙を選択してください。" xml:space="preserve">
+    <value>Actual-size printing exceeds 100 pages. Select a larger printer paper size.</value>
+  </data>
+  <data name="LYZ形式のヘッダーがありません。" xml:space="preserve">
+    <value>Missing LYZ header.</value>
+  </data>
+  <data name="LYZの長さ・図形数・終端が不正です。" xml:space="preserve">
+    <value>Invalid LYZ length, shape count or terminator.</value>
+  </data>
+  <data name="LYZ作業領域サイズが不正です。" xml:space="preserve">
+    <value>Invalid LYZ working area size.</value>
+  </data>
+  <data name="LYZファイルが大きすぎます。" xml:space="preserve">
+    <value>LYZ file is too large.</value>
+  </data>
+  <data name="LYZの座標または寸法が不正です。" xml:space="preserve">
+    <value>Invalid LYZ coordinates or dimensions.</value>
+  </data>
+  <data name="LYZ図形レコードが途中で終了しています。" xml:space="preserve">
+    <value>LYZ shape record ended unexpectedly.</value>
+  </data>
+  <data name="対応外のLYZ線分レコードです。" xml:space="preserve">
+    <value>Unsupported LYZ line record.</value>
+  </data>
+  <data name="未対応のLYZ図形形式: type " xml:space="preserve">
+    <value>Unsupported LYZ shape type: </value>
+  </data>
+  <data name=" (図形 " xml:space="preserve">
+    <value> (shape </value>
+  </data>
+  <data name=")。文字・画像などは読み込めません。" xml:space="preserve">
+    <value>). Text, images and other unsupported records cannot be imported.</value>
+  </data>
+  <data name="未対応のLYZ追加データが含まれています。" xml:space="preserve">
+    <value>Unsupported additional LYZ data.</value>
+  </data>
+  <data name="LYZ図形寸法が不正です。" xml:space="preserve">
+    <value>Invalid LYZ shape dimensions.</value>
+  </data>
+  <data name="LYZ図形の終端位置が一致しません。" xml:space="preserve">
+    <value>LYZ shape end position does not match.</value>
+  </data>
+  <data name="読み込める図形がありません。サイズだけなら「LYZ作業領域読込」を使ってください。" xml:space="preserve">
+    <value>No supported shapes. Use Read LYZ Working Area to import only the area size.</value>
+  </data>
+  <data name="余白が不正です。" xml:space="preserve">
+    <value>Invalid margin.</value>
+  </data>
+  <data name="ベクター数が多すぎます。円弧精度を調整してください。" xml:space="preserve">
+    <value>Too many vectors. Adjust arc tolerance.</value>
+  </data>
+  <data name="選択された出力対象に図形がありません。" xml:space="preserve">
+    <value>No shapes in the selected output mode.</value>
+  </data>
+  <data name="LYZヘッダーまたはEOF不正" xml:space="preserve">
+    <value>Invalid LYZ header or EOF.</value>
+  </data>
+  <data name="LYZ図形数不正" xml:space="preserve">
+    <value>Invalid LYZ shape count.</value>
+  </data>
+  <data name="LYZレコード長不正" xml:space="preserve">
+    <value>Invalid LYZ record length.</value>
+  </data>
+  <data name="LYZ円レコード不正" xml:space="preserve">
+    <value>Invalid LYZ circle record.</value>
+  </data>
+  <data name="LYZ線分レコード不正" xml:space="preserve">
+    <value>Invalid LYZ line record.</value>
+  </data>
+  <data name="LYZ図形タイプ不正" xml:space="preserve">
+    <value>Invalid LYZ shape type.</value>
+  </data>
+  <data name="LYZ終端位置不正" xml:space="preserve">
+    <value>Invalid LYZ terminator position.</value>
+  </data>
+  <data name="Gerber 外形ファイル（省略可・ドリルのみでも可）" xml:space="preserve">
+    <value>Gerber outline file (optional; drills only also supported)</value>
+  </data>
+  <data name="参照..." xml:space="preserve">
+    <value>Browse...</value>
+  </data>
+  <data name="外形をクリア" xml:space="preserve">
+    <value>Clear Outline</value>
+  </data>
+  <data name="Excellon ドリルファイル（複数可・省略可）" xml:space="preserve">
+    <value>Excellon drill files (multiple; optional)</value>
+  </data>
+  <data name="追加..." xml:space="preserve">
+    <value>Add...</value>
+  </data>
+  <data name="選択を削除" xml:space="preserve">
+    <value>Remove Selected</value>
+  </data>
+  <data name="全削除" xml:space="preserve">
+    <value>Clear All</value>
+  </data>
+  <data name="変換設定" xml:space="preserve">
+    <value>Conversion Settings</value>
+  </data>
+  <data name="円弧近似精度 (mm)" xml:space="preserve">
+    <value>Arc tolerance (mm)</value>
+  </data>
+  <data name="外形接続許容値 (mm)" xml:space="preserve">
+    <value>Join tolerance (mm)</value>
+  </data>
+  <data name="カット幅補正 (mm)" xml:space="preserve">
+    <value>Kerf (mm)</value>
+  </data>
+  <data name="余白合計 (mm)" xml:space="preserve">
+    <value>Total margin (mm)</value>
+  </data>
+  <data name="回転 (反時計回り °)" xml:space="preserve">
+    <value>Rotation CCW (°)</value>
+  </data>
+  <data name="ドリル座標桁数" xml:space="preserve">
+    <value>Drill format</value>
+  </data>
+  <data name="ドリルゼロ省略" xml:space="preserve">
+    <value>Zero suppression</value>
+  </data>
+  <data name="ドリル先行" xml:space="preserve">
+    <value>Drills first</value>
+  </data>
+  <data name="穴を円で出力" xml:space="preserve">
+    <value>Native circles</value>
+  </data>
+  <data name="出力対象" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="プレビュー更新" xml:space="preserve">
+    <value>Update Preview</value>
+  </data>
+  <data name="LYZ ファイル出力" xml:space="preserve">
+    <value>Export LYZ</value>
+  </data>
+  <data name="未変換" xml:space="preserve">
+    <value>Not converted</value>
+  </data>
+  <data name="赤：外形  ／  水色：ドリル  ｜  ホイール：拡大縮小  ／  ドラッグ：移動" xml:space="preserve">
+    <value>Red: outline / Cyan: drills | Wheel: zoom / Drag: pan</value>
+  </data>
+  <data name="自動 (Auto)" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="小数 (Decimal)" xml:space="preserve">
+    <value>Decimal</value>
+  </data>
+  <data name="前方ゼロ省略" xml:space="preserve">
+    <value>Leading zeros</value>
+  </data>
+  <data name="後方ゼロ省略" xml:space="preserve">
+    <value>Trailing zeros</value>
+  </data>
+  <data name="自動" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="外形＋ドリル" xml:space="preserve">
+    <value>Outline + Drills</value>
+  </data>
+  <data name="ドリルのみ" xml:space="preserve">
+    <value>Drills only</value>
+  </data>
+  <data name="外形のみ" xml:space="preserve">
+    <value>Outline only</value>
+  </data>
+  <data name="PCBデータをエディターに追加" xml:space="preserve">
+    <value>Add PCB Data to Editor</value>
+  </data>
+  <data name="エディターに追加" xml:space="preserve">
+    <value>Add to Editor</value>
+  </data>
+  <data name="非対応拡張子: " xml:space="preserve">
+    <value>Unsupported extension: </value>
+  </data>
+  <data name="Gerber外形 (*.gbr;*.gml;*.gko;*.gm1;*.ger;*.pho)|*.gbr;*.gml;*.gko;*.gm1;*.ger;*.pho|すべてのファイル (*.*)|*.*" xml:space="preserve">
+    <value>Gerber outline (*.gbr;*.gml;*.gko;*.gm1;*.ger;*.pho)|*.gbr;*.gml;*.gko;*.gm1;*.ger;*.pho|All files (*.*)|*.*</value>
+  </data>
+  <data name="Excellon (*.drl;*.txt;*.xln;*.exc;*.ncd)|*.drl;*.txt;*.xln;*.exc;*.ncd|すべてのファイル (*.*)|*.*" xml:space="preserve">
+    <value>Excellon (*.drl;*.txt;*.xln;*.exc;*.ncd)|*.drl;*.txt;*.xln;*.exc;*.ncd|All files (*.*)|*.*</value>
+  </data>
+  <data name="プレビュー更新を押してください。" xml:space="preserve">
+    <value>Click Update Preview.</value>
+  </data>
+  <data name="外形GerberまたはExcellonドリルを選択してください。" xml:space="preserve">
+    <value>Select a Gerber outline or Excellon drill file.</value>
+  </data>
+  <data name="図面 {0:F3} × {1:F3} mm   穴 {2}   長穴 {3}   外形 {4}   線分 {5:N0}" xml:space="preserve">
+    <value>Drawing {0:F3} × {1:F3} mm   Holes {2}   Slots {3}   Outlines {4}   Segments {5:N0}</value>
+  </data>
+  <data name="工具径 (mm): " xml:space="preserve">
+    <value>Tool diameter (mm): </value>
+  </data>
+  <data name="なし" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="LYZ作業領域: {0:F3} × {1:F3} mm (余白込み)&#13;&#10;" xml:space="preserve">
+    <value>LYZ working area: {0:F3} × {1:F3} mm (incl. margin)&#13;
+</value>
+  </data>
+  <data name="警告なし" xml:space="preserve">
+    <value>No warnings</value>
+  </data>
+  <data name="変換準備完了" xml:space="preserve">
+    <value>Ready to convert</value>
+  </data>
+  <data name="警告あり：ログを確認してください。" xml:space="preserve">
+    <value>Warnings: check the log.</value>
+  </data>
+  <data name="変換エラー" xml:space="preserve">
+    <value>Conversion Error</value>
+  </data>
+  <data name="変換失敗" xml:space="preserve">
+    <value>Conversion failed</value>
+  </data>
+  <data name="&#13;&#10;&#13;&#10;このデータを追加しますか？" xml:space="preserve">
+    <value>&#13;
+&#13;
+Add this data?</value>
+  </data>
+  <data name="選択された図形がありません。" xml:space="preserve">
+    <value>No shapes selected.</value>
+  </data>
+  <data name="&#13;&#10;&#13;&#10;このデータを出力しますか？" xml:space="preserve">
+    <value>&#13;
+&#13;
+Export this data?</value>
+  </data>
+  <data name="入力ファイルに上書きできません。" xml:space="preserve">
+    <value>Cannot overwrite an input file.</value>
+  </data>
+  <data name="出力完了: " xml:space="preserve">
+    <value>Exported: </value>
+  </data>
+  <data name="LYZを出力しました。&#13;&#10;LaserDRWで寸法・向き・切断順を確認してください。&#13;&#10;" xml:space="preserve">
+    <value>LYZ exported.&#13;
+Check dimensions, orientation and cut order in LaserDRW.&#13;
+</value>
+  </data>
+  <data name="出力完了" xml:space="preserve">
+    <value>Export Complete</value>
+  </data>
+  <data name="出力エラー" xml:space="preserve">
+    <value>Export Error</value>
+  </data>
+  <data name="外形またはドリルファイル（両方でも可）を選択し、プレビュー更新を押してください。" xml:space="preserve">
+    <value>Select outline and/or drill files and click Update Preview.</value>
+  </data>
+  <data name="加工範囲 {0:F3} × {1:F3} mm   |   グリッド {2:0.###} mm" xml:space="preserve">
+    <value>Cutting area {0:F3} × {1:F3} mm   |   Grid {2:0.###} mm</value>
+  </data>
+  <data name="幅 / φ (mm)" xml:space="preserve">
+    <value>Width / Dia (mm)</value>
+  </data>
+  <data name="角丸 R (mm)" xml:space="preserve">
+    <value>Corner R (mm)</value>
+  </data>
+  <data name="切断外枠として最後に出力" xml:space="preserve">
+    <value>Export last as cutting frame</value>
+  </data>
+  <data name="追加" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="取消" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="図形を数値で追加" xml:space="preserve">
+    <value>Add Shape Numerically</value>
+  </data>
+  <data name="外枠 " xml:space="preserve">
+    <value>Frame </value>
+  </data>
+  <data name="四角形" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="角丸四角形" xml:space="preserve">
+    <value>Rounded Rectangle</value>
+  </data>
+  <data name="角丸R (mm)" xml:space="preserve">
+    <value>Corner R (mm)</value>
+  </data>
+  <data name="ドラッグで角丸四角形を描画（小さい図形では R を自動縮小）" xml:space="preserve">
+    <value>Drag to draw a rounded rectangle (R is limited by shape size).</value>
+  </data>
+  <data name="角丸四角形の半径が不正です。" xml:space="preserve">
+    <value>Invalid rounded rectangle radius.</value>
+  </data>
+  <data name="外枠作成" xml:space="preserve">
+    <value>Create Cutting Frame</value>
+  </data>
+  <data name="図形一覧" xml:space="preserve">
+    <value>Shape List</value>
+  </data>
+  <data name="グループ化" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="グループ" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Ctrl+クリック・範囲選択  |  ドラッグ移動  |  右クリックで編集" xml:space="preserve">
+    <value>Ctrl+click / box-select | Drag to move | Right-click to edit</value>
+  </data>
+  <data name="{0} 図形を選択中" xml:space="preserve">
+    <value>{0} shapes selected</value>
+  </data>
+  <data name="最後に切断する設定・表示状態が異なる図形は同じグループにできません。" xml:space="preserve">
+    <value>Shapes with different cut-last or visibility settings cannot be grouped.</value>
+  </data>
+  <data name="最後に切断する" xml:space="preserve">
+    <value>Cut Last</value>
+  </data>
+  <data name="[最後に切断] " xml:space="preserve">
+    <value>[Cut Last] </value>
+  </data>
+  <data name="印刷プレビュー..." xml:space="preserve">
+    <value>Print Preview...</value>
+  </data>
+  <data name="印刷..." xml:space="preserve">
+    <value>Print...</value>
+  </data>
+  <data name="ABOUT" xml:space="preserve">
+    <value>ABOUT</value>
+  </data>
+  <data name="前ページ" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="次ページ" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="印刷プレビュー" xml:space="preserve">
+    <value>Print Preview</value>
+  </data>
+  <data name="閉じる" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ページ {0} / {1}" xml:space="preserve">
+    <value>Page {0} / {1}</value>
+  </data>
+  <data name="用紙 {0:0.#} × {1:0.#} mm  |  印刷可能 {2:0.#} × {3:0.#} mm" xml:space="preserve">
+    <value>Paper {0:0.#} × {1:0.#} mm  |  Printable {2:0.#} × {3:0.#} mm</value>
+  </data>
+  <data name="読み込める図形がありません。" xml:space="preserve">
+    <value>No supported shapes.</value>
+  </data>
+  <data name="設定・表示状態が異なる図形は同じグループにできません。" xml:space="preserve">
+    <value>Shapes with different settings or visibility cannot be grouped.</value>
+  </data>
+</root>
